@@ -1,0 +1,1 @@
+Made some bug trying to create option to have all edges reflected in the cnf file.  See 17 July 2019 for more details.  
